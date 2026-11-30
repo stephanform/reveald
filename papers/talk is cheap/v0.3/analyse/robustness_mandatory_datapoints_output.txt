@@ -1,0 +1,10 @@
+voluntary flag among owed rows: {'narrative': 0.206, 'numeric': 0.12}
+reporting rate by value_class x voluntary:
+                        size   mean
+value_class voluntary              
+narrative   no         17901  0.898
+            yes         4644  0.729
+numeric     no          5693  0.590
+            yes          777  0.328
+all owed: n rows 29015, firms gap>0 20/20, median gap 0.307, min 0.083, sign p=1.9e-06, Wilcoxon p=1.9e-06
+catalogue-mandatory datapoints only: n rows 23594, firms gap>0 20/20, median gap 0.304, min 0.091, sign p=1.9e-06, Wilcoxon p=1.9e-06

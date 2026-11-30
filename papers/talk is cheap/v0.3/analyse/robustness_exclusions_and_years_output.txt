@@ -1,0 +1,30 @@
+== all 20 (n=20)
+   gap                      pos 20/20  sign p=1.91e-06  Wilcoxon p=1.91e-06
+   env_minus_other          pos 19/20  sign p=4.01e-05  Wilcoxon p=1.34e-05
+   BI_change                pos 5/20  sign p=0.0414  Wilcoxon p=0.133
+   narr_change              pos 18/20  sign p=0.000402  Wilcoxon p=2.67e-05
+   num_change               pos 13/20  sign p=0.263  Wilcoxon p=0.189
+   narr_minus_num_change    pos 16/20  sign p=0.0118  Wilcoxon p=0.00365
+== without pilot (Leifheit, Olvi, TOMRA) (n=17)
+   gap                      pos 17/17  sign p=1.53e-05  Wilcoxon p=1.53e-05
+   env_minus_other          pos 16/17  sign p=0.000275  Wilcoxon p=7.63e-05
+   BI_change                pos 4/17  sign p=0.049  Wilcoxon p=0.263
+   narr_change              pos 15/17  sign p=0.00235  Wilcoxon p=0.000214
+   num_change               pos 12/17  sign p=0.143  Wilcoxon p=0.19
+   narr_minus_num_change    pos 13/17  sign p=0.049  Wilcoxon p=0.015
+== without Maxima (n=19)
+   gap                      pos 19/19  sign p=3.81e-06  Wilcoxon p=3.81e-06
+   env_minus_other          pos 18/19  sign p=7.63e-05  Wilcoxon p=2.67e-05
+   BI_change                pos 4/19  sign p=0.0192  Wilcoxon p=0.0446
+   narr_change              pos 17/19  sign p=0.000729  Wilcoxon p=5.34e-05
+   num_change               pos 12/19  sign p=0.359  Wilcoxon p=0.312
+   narr_minus_num_change    pos 15/19  sign p=0.0192  Wilcoxon p=0.00533
+gap 2024: firms >0 20/20, min 0.051, median 0.302
+gap 2025: firms >0 20/20, min 0.121, median 0.331
+datapoint_id     data_type value_class paragraph                                                                                                                                                  datapoint_name
+     E1-6_19       percent     numeric   AR 45 d                                                                                           Disclosure of types of contractual instruments, Scope 2 GHG emissions
+     E1-6_20       percent     numeric   AR 45 d                                                       Percentage of market-based Scope 2 GHG emissions linked to purchased electricity bundled with instruments
+     E1-6_21       percent     numeric   AR 45 d Percentage of contractual instruments used for sale and purchase of energy bundled with attributes about energy generation in relation to Scope 2 GHG emissions
+     E1-7_05 ghg_emissions     numeric       58a                                                                                                                                  Total GHG removals and storage
+     G1-5_06      monetary     numeric    29 b i                                                                                                                            In-kind political contributions made
+    MDR-A_08      monetary     numeric     AR 23                                                        Current and future financial resources allocated to action plan, breakdown by time horizon and resources

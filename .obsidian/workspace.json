@@ -4,39 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "d64be52de7f390a8",
+        "id": "fda890492e744988",
         "type": "tabs",
         "children": [
           {
-            "id": "36134df5b4a85a04",
+            "id": "ad190749d53219ef",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/julia/Nextcloud/MDs/Reveald_Entscheidungen_S1_bis_S8_2026-10-12.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Reveald_Entscheidungen_S1_bis_S8_2026-10-12"
-            }
-          },
-          {
-            "id": "5bd1b057ff5609a5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/julia/Nextcloud/MDs/ENTSCHEIDUNGSVORLAGE.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "ENTSCHEIDUNGSVORLAGE"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -61,7 +42,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Dateiexplorer"
+              "title": "Files"
             }
           },
           {
@@ -194,16 +175,16 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Schnellauswahl öffnen": false,
-      "graph:Graph-Ansicht öffnen": false,
-      "canvas:Neuen Canvas erstellen": false,
-      "daily-notes:Heutige Notiz öffnen": false,
-      "templates:Vorlage einfügen": false,
-      "command-palette:Befehlspalette öffnen": false,
-      "bases:Neue Base erstellen": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
-  "active": "5bd1b057ff5609a5",
+  "active": "22d52446cf57f2da",
   "lastOpenFiles": [
     "file:C:/Users/julia/Nextcloud/MDs/ENTSCHEIDUNGSVORLAGE.md",
     "docs/bibliography/reveald_bibliography.md"

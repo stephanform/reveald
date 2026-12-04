@@ -1,0 +1,5 @@
+  q["nil"] = q.company_reported_value.str.contains(NEG) & ~q.company_reported_value.str.contains(r"\d[\d.,]*\s*(%|m€|€|EUR|t\b|tCO2|MWh|million|thousand)", case=False)
+substitutions (numeric, qualitative_answer): 291; verbal nil statements (heuristic): 161 (55%)
+nil by standard: {'G1': 47, 'E1': 41, 'S1': 38, 'E2': 13, 'ESRS2': 9, 'S2': 4, 'MDR': 3, 'E5': 2, 'E4': 2, 'E3': 2}
+coding rules (main): numeric rate 0.559, firms with gap>0 20/20, median gap 0.307, min 0.083, sign p=1.9e-06, Wilcoxon p=1.9e-06
+nil statements counted as reported: numeric rate 0.583, firms with gap>0 20/20, median gap 0.281, min 0.083, sign p=1.9e-06, Wilcoxon p=1.9e-06

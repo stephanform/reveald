@@ -1,0 +1,16 @@
+RQ1 gap narrative-numeric per firm: n=20 pos=20 neg=0 median=0.307 mean=0.306  sign-test p=1.9e-06  Wilcoxon p=1.9e-06  paired t p=1e-11
+   firm gaps min/max: 0.083 0.53
+RQ4 change narrative 24->25: n=20 pos=18 neg=2 median=0.044 mean=0.060  sign-test p=0.0004  Wilcoxon p=2.7e-05  paired t p=0.00038
+RQ4 change numeric 24->25: n=20 pos=13 neg=7 median=0.020 mean=0.016  sign-test p=0.26  Wilcoxon p=0.19  paired t p=0.17
+RQ4 narrative change minus numeric change: n=20 pos=16 neg=4 median=0.024 mean=0.043  sign-test p=0.012  Wilcoxon p=0.0037  paired t p=0.0053
+RQ2 substitution per firm: firms>0 18/20, median 0.090, min 0.000, max 0.305
+RQ3 BI per firm: median 0.305, min 0.149, max 0.580
+RQ3 BI E2-E4 minus other (firms with both): n=20 pos=19 neg=1 median=0.272 mean=0.260  sign-test p=4e-05  Wilcoxon p=1.3e-05  paired t p=4.8e-06
+RQ3 BI change 24->25: n=20 pos=5 neg=15 median=-0.010 mean=-0.015  sign-test p=0.041  Wilcoxon p=0.13  paired t p=0.29
+   BI rank corr 24/25: 0.94
+Spearman gap~log size: rho=-0.286 p=0.222
+Spearman BI~log size: rho=0.317 p=0.173
+Spearman BI~gap: rho=-0.134 p=0.574
+obligation groups: {'mandatory': 11, 'voluntary': 8, 'mandatory/voluntary': 1}
+gap mandatory vs voluntary: 0.316 vs 0.297, MWU p=0.442
+BI  mandatory vs voluntary: 0.316 vs 0.306, MWU p=0.778
